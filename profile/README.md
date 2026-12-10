@@ -7,4 +7,4 @@ project managers via SMS/Email about changes in Jira, GitHub and ClickUp.
 
 **Stack:** Java 25 · Spring Boot 4 · Kafka · PostgreSQL · MongoDB · Kubernetes (Minikube)
 
-**Team:** Abdalla Mahamid ([@abedkhma](https://github.com/abedkhma)) · Mohammed Ibrahim ([@Mohammedib24](https://github.com/Mohammedib24)) · Hilal Sharkawi · Tasneem
+**Team:** Abdalla Mahamid ([@abedkhma](https://github.com/abedkhma)) · Mohammed Ibrahim ([@Mohammedib24](https://github.com/Mohammedib24)) · Hilal Sharkawi([HilalSarkawi](https://github.com/HilalSharkawi)) · Tasneem
